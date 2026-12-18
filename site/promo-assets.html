@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promo Assets: Launching and Promoting Your Audiobook | KDP Audiobook Production Guide</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; }
+    header { border-bottom: 2px solid #007acc; padding-bottom: 10px; margin-bottom: 30px; }
+    h1 { color: #007acc; margin-bottom: 5px; }
+    h2 { color: #2c3e50; border-bottom: 1px solid #eee; padding-bottom: 5px; margin-top: 30px; }
+    h3 { color: #34495e; }
+    p { margin: 15px 0; }
+    ul { padding-left: 25px; }
+    li { margin: 8px 0; }
+    a { color: #007acc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .docs-nav { background: #f8f9fa; padding: 15px; border-radius: 6px; margin-bottom: 30px; border: 1px solid #e1e4e8; }
+    .docs-nav ul { list-style: none; padding: 0; margin: 0; }
+    .docs-nav li { margin: 8px 0; }
+    .docs-nav a { font-weight: 600; }
+    .back-link { margin-top: 40px; display: inline-block; }
+    footer { margin-top: 50px; border-top: 1px solid #eee; padding-top: 20px; color: #666; font-size: 0.9em; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+    pre { background: #f4f4f4; padding: 15px; border-radius: 6px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KDP Audiobook Production Guide</h1>
+    <p>Producing audiobooks through KDP/ACX without $300+/book studio fees</p>
+    
+    <nav class="docs-nav">
+      <ul>
+        <li><a href="acx-vs-self-production.html">ACX vs Self-Production: Choosing Your Audiobook Path</a></li>
+<li><a href="gg-tts-options.html">GG/TTS Options for Audiobook Production</a></li>
+<li><a href="technical-specs.html">Technical Specs: ACX Audio Requirements</a></li>
+<li><a href="budget-workflow.html">Budget Production Workflow: From Manuscript to ACX</a></li>
+<li><a href="cover-art.html">Cover Art for Audiobook Production</a></li>
+<li><a href="promo-assets.html">Promo Assets: Launching and Promoting Your Audiobook</a></li>
+      </ul>
+    </nav>
+  
+  </header>
+  <main>
+    <h1>Promo Assets: Launching and Promoting Your Audiobook</h1>
+<p>Your audiobook is produced and ACX-approved. Now you need to let people know it exists. This guide covers the promo assets you should create to launch your audiobook successfully and keep it visible after launch. Most assets cost $0 to create.</p>
+<h2>Why Promo Assets Matter</h2>
+<p>An audiobook hidden on page 10 of Amazon search results will not sell. Proactive promotion puts your audiobook in front of listeners browsing, searching, and listening. Many KDP authors sell fewer than 100 audiobooks total because they never launch with visibility. You can avoid this with a few well-made assets.</p>
+<h2>Essential Promo Assets (Create These First)</h2>
+<h3>1. Audiobook Cover Image (Already Done)</h3>
+<p>Your 2400x2400 cover art from the Cover Art doc is your foundational asset. You will use this exact image for:
+- Amazon and Audible listings
+- Social media posts
+- Email newsletter headers
+- Amazon Author page</p>
+<p><strong>Size requirements:</strong> 2400x2400 pixels, JPEG/PNG, under 5 MB</p>
+<h3>2. Social Media Graphics (3 Platforms)</h3>
+<p>Create three post types to announce your audiobook:</p>
+<h4>Twitter / X Post</h4>
+```
+🎧 Audiobook Alert! "The Night Shift Survival Guide" is now available!
+<p>I produced this audiobook entirely on a KDP budget — no $300 narrator fees. Using open-source TTS and Audacity, I brought my nonfiction book to life for under $25.</p>
+<p>🔊 Listen free with an Audible trial: [your affiliate link]
+📖 Read the Kindle version: [your KDP link]</p>
+<p>#Audiobook #KDP #SelfPublish #Nonfiction #TTS #WritingCommunity
+```</p>
+<p><strong>Size:</strong> 1200x675 pixels (Twitter recommended). Use your cover art with title + "Now Available" text overlay.</p>
+<h4>Instagram Post</h4>
+Square post (1080x1080) or carousel:
+- Slide 1: Cover art + "Audiobook Now Available" badge
+- Slide 2: Key benefit or chapter highlight in text
+- Slide 3: "Link in bio" or "Available on Audible/Amazon"
+<p><strong>Size:</strong> 1080x1080 pixels</p>
+<h4>Facebook Post</h4>
+Longer post format works well on Facebook:
+- Share your author page or writing group
+- Include cover art
+- Ask for reviews or listens
+<p><strong>Size:</strong> 1200x630 pixels (link preview recommended)</p>
+<h3>3. Audiogram (15-60 Second Video)</h3>
+<p>An audiogram is a short video that plays a 15-60 second clip from your audiobook with visualizer bars and your cover art. These perform exceptionally well on social media.</p>
+<p><strong>Free tools:</strong>
+- Headliner.app (free tier, watermark)
+- Audiogram.co (free trial)
+- Audacity + FFmpeg (completely free, no watermark)</p>
+<p><strong>How to create in Audacity + FFmpeg (free, no watermark):</strong></p>
+<p>1. Export a 15-60 second clip from your audiobook's intro chapter
+2. In Audacity: Select the clip > Effect > Clip Name > add "Chapter Intro"
+3. Export as WAV
+4. Use FFmpeg to create video:</p>
+<p>```
+ffmpeg -i cover-art.jpg -i intro.wav -c:v libx264 -c:a aac -shortest -vf "drawtext=text='The Night Shift Survival Guide':fontsize=24:fontcolor=white:x=(w-text_width)/2:y=(h-text_height)/2" -pix_fmt yuv420p audiogram.mp4
+```</p>
+<p>This places your title text centered on the cover art video.</p>
+<p><strong>Final video specs:</strong>
+- 1080x1080 or 1280x720 pixels
+- MP4 format
+- 15-60 seconds
+- Loopable or single play
+- Background visualizer bars optional</p>
+<h3>4. Author Bio Update</h3>
+<p>Update your author bio on:
+- Amazon Author Central
+- Your website or Substack
+- KDP dashboard
+- Any social media profiles</p>
+<p>Include a sentence about your audiobook:
+> "Now available as an audiobook — produced independently using open-source tools at under $25 total cost."</p>
+<h3>5. Email Newsletter Announcement</h3>
+<p>If you have an email list (Substack, Mailchimp, ConvertKit, etc.):</p>
+<p><strong>Subject:</strong> New audiobook: The Night Shift Survival Guide</p>
+<p><strong>Body:</strong></p>
+<p>Hi friends,</p>
+<p>I'm excited to share that my book "The Night Shift Survival Guide" is now available as an audiobook — and I produced it entirely on a KDP budget, without paying $300+ for a narrator.</p>
+<p>Using open-source text-to-speech tools and free audio editing, I created an ACX-compliant audiobook for under $25 total. The audiobook is now live on Audible, Amazon, and Apple Books.</p>
+<p>You can listen free with an Audible trial: [link]
+Or buy the Kindle + audio bundle: [link]</p>
+<p>Thanks for supporting my work.</p>
+<p>— Sarah</p>
+<p><strong>Track clicks and opens</strong> to measure interest.</p>
+<h3>6. Amazon "Also Bought" and Category Strategy</h3>
+<p>When your audiobook goes live on ACX:</p>
+<p>1. <strong>Select categories:</strong> Choose the most specific, relevant categories on Amazon. Categories with fewer books but active readers are better than broad ones.</p>
+<p>2. <strong>Encourage early reviews:</strong> Offer 2-3 free or discounted listens in exchange for honest reviews. This helps your audiobook rank.</p>
+<p>3. <strong>Cross-link your Kindle and audiobook:</strong> On your KDP page, link the audiobook. On your ACX page, link the Kindle edition. This captures readers who buy both formats.</p>
+<p>4. <strong>Use Amazon Ads (optional, $100+):</strong> If you have budget, Sponsored Products ads can boost visibility for both Kindle and audiobook editions.</p>
+<h2>Launch Checklist: First 48 Hours</h2>
+<p>When your audiobook goes live on ACX, execute this sequence:</p>
+<p><strong>Hour 0:</strong> Audiobook goes live. Celebrate! 🎉</p>
+<p><strong>Hour 2:</strong> Post on all social media (Twitter, Instagram, Facebook) with cover art graphics.</p>
+<p><strong>Hour 4:</strong> Send email newsletter to your list.</p>
+<p><strong>Hour 6:</strong> Share in 2-3 writing groups or author communities (not spammy self-promotion; contribute value first).</p>
+<p><strong>Hour 12:</strong> Post an audiogram video to Twitter and Facebook.</p>
+<p><strong>Hour 24:</strong> Send a follow-up email to your list. Post another social media update.</p>
+<p><strong>Hour 48:</strong> Check Amazon rankings. Respond to any reviews (positive or professional for negative).</p>
+<h2>Ongoing Promotion (Month 2-3)</h2>
+<p>After the launch burst, maintain visibility with:</p>
+<p>- <strong>Monthly social posts:</strong> Share a quote or chapter highlight from your audiobook
+- <strong>New release email:</strong> Every new book or audiobook you produce
+- <strong>Author website/Blog:</strong> Publish a "behind the scenes" post about producing your audiobook on a budget
+- <strong>Amazon Posts:</strong> If you have Amazon Author Central, post regularly
+- <strong>Goodreads giveaways:</strong> Offer physical copies or audiobook codes</p>
+<h2>Free Asset Templates You Can Reuse</h2>
+<h3>Twitter Template (Save This)</h3>
+<p>Every audiobook you produce can use this Twitter post structure:</p>
+<p>```
+🎧 Audiobook Alert! "[Book Title]" is now available!</p>
+<p>I produced this audiobook on a KDP budget — no $300 narrator fees. Using open-source TTS and Audacity, I brought my nonfiction book to life for under $25.</p>
+<p>🔊 Listen free with an Audible trial: [link]
+📖 Read the Kindle version: [link]</p>
+<p>#Audiobook #KDP #SelfPublish #[YourGenre] #TTS #WritingCommunity
+```</p>
+<h3>Instagram Template (Save This)</h3>
+<p>Square post with three slides:
+- Slide 1: Cover art + "Now Available" badge
+- Slide 2: Key benefit or "20% off intro" text
+- Slide 3: "Link in bio" graphic</p>
+<h3>Email Template (Save This)</h3>
+<p>Every audiobook launch email follows this structure:</p>
+<p><strong>Subject:</strong> New audiobook: [Book Title]</p>
+<p><strong>Body:</strong>
+```
+Hi friends,</p>
+<p>I'm excited to share that my book "[Book Title]" is now available as an audiobook — and I produced it entirely on a KDP budget, without paying $300+ for a narrator.</p>
+<p>Using open-source text-to-speech tools and free audio editing, I created an ACX-compliant audiobook for under $25 total. The audiobook is now live on Audible, Amazon, and Apple Books.</p>
+<p>You can listen free with an Audible trial: [link]
+Or buy the Kindle + audio bundle: [link]</p>
+<p>Thanks for supporting my work.</p>
+<p>— [Your Name]
+```</p>
+<h2>Tracking What Works</h2>
+<p>After 3 months of promotion, review these metrics:</p>
+<p>- <strong>Amazon sales rank</strong> for both Kindle and audiobook
+- <strong>Audiobook units sold</strong> (from ACX dashboard)
+- <strong>Email click-through rates</strong> on your launch announcements
+- <strong>Social engagement</strong> (likes, retweets, comments on your audiobook posts)
+- <strong>Review count and rating</strong> on Audible/Amazon</p>
+<p>Double down on the channels that drive the most actual sales. Drop the ones that get attention but no buys.</p>
+<p>---</p>
+<h2>Your Complete Promo Asset Checklist</h2>
+<p>- [ ] Social media graphics (Twitter, Instagram, Facebook) with cover art
+- [ ] Audiogram video (15-60 sec, cover art with title text)
+- [ ] Updated author bio on Amazon Author Central, website, socials
+- [ ] Email newsletter announcement
+- [ ] Amazon category strategy and cross-linking
+- [ ] Launch schedule (first 48 hours mapped out)
+- [ ] Monthly promotion calendar</p>
+<p>---</p>
+<p><em>Related docs: <a href="./acx-vs-self-production.html">ACX vs Self-Production</a> | <a href="./gg-tts-options.html">GG/TTS Options</a> | <a href="./technical-specs.html">Technical Specs</a> | <a href="./budget-workflow.html">Budget Production Workflow</a> | <a href="./cover-art.html">Cover Art</a></em></p>
+  </main>
+  <footer>
+    <p>&copy; 2026 Asdale Dynamics, LLC. Plain-English beginner manuals for KDP authors.</p>
+  </footer>
+</body>
+</html>

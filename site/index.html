@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KDP Audiobook Production Guide - Home | KDP Audiobook Production Guide</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; }
+    header { border-bottom: 2px solid #007acc; padding-bottom: 10px; margin-bottom: 30px; }
+    h1 { color: #007acc; margin-bottom: 5px; }
+    h2 { color: #2c3e50; border-bottom: 1px solid #eee; padding-bottom: 5px; margin-top: 30px; }
+    h3 { color: #34495e; }
+    p { margin: 15px 0; }
+    ul { padding-left: 25px; }
+    li { margin: 8px 0; }
+    a { color: #007acc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .docs-nav { background: #f8f9fa; padding: 15px; border-radius: 6px; margin-bottom: 30px; border: 1px solid #e1e4e8; }
+    .docs-nav ul { list-style: none; padding: 0; margin: 0; }
+    .docs-nav li { margin: 8px 0; }
+    .docs-nav a { font-weight: 600; }
+    .back-link { margin-top: 40px; display: inline-block; }
+    footer { margin-top: 50px; border-top: 1px solid #eee; padding-top: 20px; color: #666; font-size: 0.9em; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+    pre { background: #f4f4f4; padding: 15px; border-radius: 6px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KDP Audiobook Production Guide</h1>
+    <p>Producing audiobooks through KDP/ACX without $300+/book studio fees</p>
+    
+    <nav class="docs-nav">
+      <ul>
+        <li><a href="acx-vs-self-production.html">ACX vs Self-Production: Choosing Your Audiobook Path</a></li>
+<li><a href="gg-tts-options.html">GG/TTS Options for Audiobook Production</a></li>
+<li><a href="technical-specs.html">Technical Specs: ACX Audio Requirements</a></li>
+<li><a href="budget-workflow.html">Budget Production Workflow: From Manuscript to ACX</a></li>
+<li><a href="cover-art.html">Cover Art for Audiobook Production</a></li>
+<li><a href="promo-assets.html">Promo Assets: Launching and Promoting Your Audiobook</a></li>
+      </ul>
+    </nav>
+  
+  </header>
+  <main>
+    
+  <h2>Welcome to the KDP Audiobook Production Guide</h2>
+  <p>This plain-English beginner manual shows you how to produce audiobooks through KDP/ACX without $300+/book studio fees.</p>
+  <p>The complete pipeline costs $0-$25 total using open-source TTS tools, Audacity audio editing, and free distribution paths.</p>
+  
+  <h3>Documentation</h3>
+  <ul>
+    <li><a href="acx-vs-self-production.html">ACX vs Self-Production: Choosing Your Audiobook Path</a></li>
+<li><a href="gg-tts-options.html">GG/TTS Options for Audiobook Production</a></li>
+<li><a href="technical-specs.html">Technical Specs: ACX Audio Requirements</a></li>
+<li><a href="budget-workflow.html">Budget Production Workflow: From Manuscript to ACX</a></li>
+<li><a href="cover-art.html">Cover Art for Audiobook Production</a></li>
+<li><a href="promo-assets.html">Promo Assets: Launching and Promoting Your Audiobook</a></li>
+  </ul>
+
+  <h3>Quick Start</h3>
+  <pre><code># Read the overview first
+cat docs/acx-vs-self-production.md
+
+# Install prerequisites
+# Piper TTS: https://github.com/rhvoice/piper
+# Audacity: https://www.audacityteam.org/
+
+# Generate sample audio
+echo "Welcome to your audiobook." | ./piper -m en_US-lessac-medium.onnx -f sample.wav
+
+# Process in Audacity (see technical-specs.md for step-by-step)
+</code></pre>
+
+  <h3>Run Tests</h3>
+  <pre><code>npm test</code></pre>
+
+  </main>
+  <footer>
+    <p>&copy; 2026 Asdale Dynamics, LLC. Plain-English beginner manuals for KDP authors.</p>
+  </footer>
+</body>
+</html>

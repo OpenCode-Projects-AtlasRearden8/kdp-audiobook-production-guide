@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Production Workflow: From Manuscript to ACX | KDP Audiobook Production Guide</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; }
+    header { border-bottom: 2px solid #007acc; padding-bottom: 10px; margin-bottom: 30px; }
+    h1 { color: #007acc; margin-bottom: 5px; }
+    h2 { color: #2c3e50; border-bottom: 1px solid #eee; padding-bottom: 5px; margin-top: 30px; }
+    h3 { color: #34495e; }
+    p { margin: 15px 0; }
+    ul { padding-left: 25px; }
+    li { margin: 8px 0; }
+    a { color: #007acc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .docs-nav { background: #f8f9fa; padding: 15px; border-radius: 6px; margin-bottom: 30px; border: 1px solid #e1e4e8; }
+    .docs-nav ul { list-style: none; padding: 0; margin: 0; }
+    .docs-nav li { margin: 8px 0; }
+    .docs-nav a { font-weight: 600; }
+    .back-link { margin-top: 40px; display: inline-block; }
+    footer { margin-top: 50px; border-top: 1px solid #eee; padding-top: 20px; color: #666; font-size: 0.9em; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+    pre { background: #f4f4f4; padding: 15px; border-radius: 6px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KDP Audiobook Production Guide</h1>
+    <p>Producing audiobooks through KDP/ACX without $300+/book studio fees</p>
+    
+    <nav class="docs-nav">
+      <ul>
+        <li><a href="acx-vs-self-production.html">ACX vs Self-Production: Choosing Your Audiobook Path</a></li>
+<li><a href="gg-tts-options.html">GG/TTS Options for Audiobook Production</a></li>
+<li><a href="technical-specs.html">Technical Specs: ACX Audio Requirements</a></li>
+<li><a href="budget-workflow.html">Budget Production Workflow: From Manuscript to ACX</a></li>
+<li><a href="cover-art.html">Cover Art for Audiobook Production</a></li>
+<li><a href="promo-assets.html">Promo Assets: Launching and Promoting Your Audiobook</a></li>
+      </ul>
+    </nav>
+  
+  </header>
+  <main>
+    <h1>Budget Production Workflow: From Manuscript to ACX</h1>
+<p>This is the step-by-step workflow for producing an ACX-compliant audiobook on a tight budget. It covers everything from preparing your manuscript to uploading your finished files. Total out-of-pocket cost: $0-$25. Time investment: 20-40 hours for your first book.</p>
+<h2>Phase 1: Prepare Your Manuscript</h2>
+<h3>Step 1: Format for TTS</h3>
+<p>Text-to-speech reads exactly what you give it. Before recording, clean up your manuscript:</p>
+<p>- Remove all formatting (bold, italics, headers, footers)
+- Remove page numbers, table of contents, and dedication pages (or keep dedication if you want it read)
+- Convert all text to plain, readable sentences
+- Spell out numbers that might be misread (e.g., "2024" might read as "two thousand twenty-four" or "twenty twenty-four" depending on the voice)
+- Expand abbreviations (e.g., "Dr." → "Doctor", "etc." → "et cetera")
+- Add chapter markers (e.g., "Chapter One: Getting Started")</p>
+<h3>Step 2: Split Into Chapters</h3>
+<p>Process one chapter at a time. This makes it easier to:
+- Catch pronunciation errors early
+- Manage file sizes
+- Re-record only problem sections
+- Upload incrementally to ACX</p>
+<p>Save each chapter as a separate plain text file: `chapter-01.txt`, `chapter-02.txt`, etc.</p>
+<h3>Step 3: Create a Pronunciation List</h3>
+<p>Scan your manuscript for words your TTS engine might mispronounce:
+- Character names and places
+- Technical terms and acronyms
+- Medical or legal terms
+- Brand names
+- Unusual spellings</p>
+<p>Write down each word and how you want it pronounced. Test each one with your TTS engine before producing the full chapter.</p>
+<h2>Phase 2: Generate Audio with TTS</h2>
+<h3>Step 4: Install Your TTS Tool</h3>
+<p>We recommend Piper for this workflow because it is free, local, and private.</p>
+<p>Download Piper and a voice model (such as `en_US-lessac-medium.onnx`) from the official Piper GitHub releases.</p>
+<h3>Step 5: Generate Chapter Audio</h3>
+<p>For each chapter, run Piper:</p>
+<p>```
+cat chapter-01.txt | ./piper -m en_US-lessac-medium.onnx -f chapter-01-raw.wav
+```</p>
+<p>Repeat for every chapter. You now have raw WAV files for each chapter.</p>
+<h3>Step 6: Listen and Fix</h3>
+<p>Listen to each raw chapter all the way through. Note:
+- Mispronounced words
+- Awkward pauses or pacing
+- Background noise or glitches
+- Volume inconsistencies</p>
+<p>Fix pronunciation errors by editing the text file and regenerating that section.</p>
+<h2>Phase 3: Edit and Master in Audacity</h2>
+<h3>Step 7: Import and Clean</h3>
+<p>Open Audacity. Import your raw WAV chapter.</p>
+<p>1. Select all audio (Ctrl+A / Cmd+A)
+2. Effect > Noise Removal and Repair > Noise Reduction > Get Noise Profile (select a silent section first)
+3. Select all again, apply Noise Reduction (12 dB reduction, sensitivity 6)
+4. Effect > Volume and Compression > Normalize > Peak amplitude -3.0 dB
+5. Effect > Volume and Compression > Loudness Normalization > Loudness -20 dB, Peak -3.0 dB</p>
+<h3>Step 8: Add Chapter Intro and Outro</h3>
+<p>Add a brief intro at the start of each chapter:
+> "Chapter One: Getting Started"</p>
+<p>And a brief outro:
+> "End of Chapter One. When you are ready, proceed to Chapter Two."</p>
+<p>This helps listeners navigate your audiobook.</p>
+<h3>Step 9: Export MP3</h3>
+<p>File > Export > Export as MP3:
+- Bitrate: 192 kbps (constant)
+- Channel: Mono
+- Save as: `chapter-01.mp3`</p>
+<p>Add ID3 tags (title, author, narrator, album, year, genre).</p>
+<p>Repeat for every chapter.</p>
+<h2>Phase 4: Cover Art</h2>
+<h3>Step 10: Create Your Audiobook Cover</h3>
+<p>See the Cover Art doc for full details. Key requirements:
+- Square image (minimum 2400 x 2400 pixels)
+- Clear title and author name readable at thumbnail size
+- No more than 5 MB file size
+- JPEG or PNG format</p>
+<h2>Phase 5: Upload to ACX</h2>
+<h3>Step 11: Create Your ACX Account</h3>
+<p>Go to acx.com and sign in with your Amazon account. Complete your profile as a rights holder (you own the rights to your book).</p>
+<h3>Step 12: Start a New Title</h3>
+<p>Click "Add New Title" and search for your book on Amazon. If your book is published on KDP, it should appear in the search results.</p>
+<p>Select your book and choose "I am the rights holder."</p>
+<h3>Step 13: Choose Production Method</h3>
+<p>Select "I will produce the audiobook myself" or similar self-production option. This tells ACX you are uploading your own files.</p>
+<h3>Step 14: Upload Files</h3>
+<p>Upload your files in this order:
+1. Cover art
+2. Chapter 1 MP3
+3. Chapter 2 MP3
+4. ...continue for all chapters
+5. Sample clip (1-5 minutes, ACX uses this for the preview)</p>
+<h3>Step 15: Submit for Review</h3>
+<p>ACX reviews your submission within 7-14 business days. They check:
+- Technical specs (bitrate, RMS, peak, noise floor)
+- Content matches your book
+- Cover art requirements
+- No prohibited content</p>
+<p>If approved, your audiobook goes live on Audible, Amazon, and Apple Books.</p>
+<h2>Phase 6: Promote</h2>
+<p>See the Promo Assets doc for details on creating social media graphics, audiograms, and launch announcements.</p>
+<h2>Total Cost Breakdown</h2>
+<p>| Item | Cost |
+|------|------|
+| Piper TTS | $0 |
+| Audacity | $0 |
+| Cover art (Canva free tier or GIMP) | $0 |
+| ACX upload | $0 |
+| Optional: premium voice or stock image | $0-$25 |
+| <strong>Total</strong> | <strong>$0-$25</strong> |</p>
+<h2>Time Estimate for First Book</h2>
+<p>| Task | Time |
+|------|------|
+| Manuscript preparation | 2-4 hours |
+| TTS generation | 2-4 hours |
+| Audacity editing per chapter | 0.5-1 hour per chapter |
+| Cover art | 1-2 hours |
+| ACX setup and upload | 1-2 hours |
+| <strong>Total</strong> | <strong>20-40 hours</strong> |</p>
+<h2>Troubleshooting Common Problems</h2>
+<h3>Problem: ACX rejects for "poor audio quality"</h3>
+<strong>Fix:</strong> Re-check RMS (-18 to -23 dB), peak (-3 to -6 dB), and noise floor (-60 dB or quieter). Re-process in Audacity.
+<h3>Problem: TTS mispronounces key terms</h3>
+<strong>Fix:</strong> Edit the text to spell words phonetically, or record those specific words yourself and splice them in.
+<h3>Problem: Audio sounds robotic</h3>
+<strong>Fix:</strong> This is inherent to TTS. For nonfiction, most listeners accept clear synthetic speech. Add intonation by adjusting pacing in Audacity (silence between paragraphs, slight pauses before emphasis).
+<h3>Problem: File too large for ACX</h3>
+<strong>Fix:</strong> ACX has a 170 MB per-file limit. At 192 kbps mono, a 60-minute chapter is roughly 85 MB, well under the limit. If a file is too large, split it into parts.
+<h2>Your First Audiobook Checklist</h2>
+<p>- [ ] Manuscript cleaned and formatted for TTS
+- [ ] Chapters split into separate text files
+- [ ] Pronunciation list created and tested
+- [ ] TTS audio generated for all chapters
+- [ ] All chapters edited in Audacity (noise reduction, normalize, loudness)
+- [ ] All chapters exported as 192 kbps mono MP3
+- [ ] ID3 tags added to all files
+- [ ] Cover art created (2400x2400, under 5 MB)
+- [ ] ACX account created
+- [ ] All files uploaded to ACX
+- [ ] Submission sent for review</p>
+<p>Once ACX approves your audiobook, it is live on Audible, Amazon, and Apple Books — for $25 or less.</p>
+<p>---</p>
+<p><em>Related docs: <a href="./acx-vs-self-production.html">ACX vs Self-Production</a> | <a href="./gg-tts-options.html">GG/TTS Options</a> | <a href="./technical-specs.html">Technical Specs</a> | <a href="./cover-art.html">Cover Art</a> | <a href="./promo-assets.html">Promo Assets</a></em></p>
+  </main>
+  <footer>
+    <p>&copy; 2026 Asdale Dynamics, LLC. Plain-English beginner manuals for KDP authors.</p>
+  </footer>
+</body>
+</html>
